@@ -66,7 +66,6 @@ secure payment flows, real-time features, and a polished user experience.
 | [**shop-website**](https://github.com/sandeep780049/shop-website) | Full-stack e-commerce app — React storefront + admin panel with an Express/MongoDB backend. |
 | [**booking-platform**](https://github.com/sandeep780049/booking-platform) | Fullstack adventure booking & management platform. Node.js/Express + MongoDB backend, React/Vite frontend. Bookings, PayPal & Revolut payments, instructor payouts, real-time chat, multi-language support, admin/instructor dashboards. |
 
-[![Contributor](https://img.shields.io/badge/1st%20PR%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://kestra.io/community?from=github-badge)
 ## 📊 GitHub Stats
 
 <div align="center">
