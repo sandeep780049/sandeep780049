@@ -73,7 +73,7 @@ secure payment flows, real-time features, and a polished user experience.
 
 ![Sandeep's GitHub stats](https://github-readme-stats.vercel.app/api?username=sandeep780049&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sandeep780049&layout=compact&theme=tokyonight&hide_border=true&langs_count=10)
+![Top Languages](./most-used-languages.svg)
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sandeep780049&theme=tokyonight&hide_border=true)
 

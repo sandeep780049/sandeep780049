@@ -1,0 +1,40 @@
+<svg width="450" height="220" viewBox="0 0 450 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Most Used Languages">
+  <rect x="0.5" y="0.5" width="449" height="219" rx="10" fill="#1A1B27" stroke="#2f334d"/>
+  <text x="25" y="38" font-family="'Segoe UI', Ubuntu, sans-serif" font-size="18" font-weight="600" fill="#70a5fd">Most Used Languages</text>
+
+  <defs>
+    <clipPath id="bar">
+      <rect x="25" y="58" width="370" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bar)">
+    <rect x="25" y="58" width="155.4" height="10" fill="#f1e05a"/>
+    <rect x="180.4" y="58" width="55.5" height="10" fill="#3178c6"/>
+    <rect x="235.9" y="58" width="51.8" height="10" fill="#3572A5"/>
+    <rect x="287.7" y="58" width="44.4" height="10" fill="#b07219"/>
+    <rect x="332.1" y="58" width="25.9" height="10" fill="#F05138"/>
+    <rect x="358.0" y="58" width="18.5" height="10" fill="#dea584"/>
+    <rect x="376.5" y="58" width="11.1" height="10" fill="#336790"/>
+    <rect x="387.6" y="58" width="7.4" height="10" fill="#e34c26"/>
+  </g>
+
+  <g font-family="'Segoe UI', Ubuntu, sans-serif" font-size="14" fill="#38bdae">
+    <circle cx="30" cy="100" r="5" fill="#f1e05a"/>
+    <text x="42" y="105">JavaScript 42.00%</text>
+    <circle cx="30" cy="130" r="5" fill="#3178c6"/>
+    <text x="42" y="135">TypeScript 15.00%</text>
+    <circle cx="30" cy="160" r="5" fill="#3572A5"/>
+    <text x="42" y="165">Python 14.00%</text>
+    <circle cx="30" cy="190" r="5" fill="#b07219"/>
+    <text x="42" y="195">Java 12.00%</text>
+
+    <circle cx="235" cy="100" r="5" fill="#F05138"/>
+    <text x="247" y="105">Swift 7.00%</text>
+    <circle cx="235" cy="130" r="5" fill="#dea584"/>
+    <text x="247" y="135">Rust 5.00%</text>
+    <circle cx="235" cy="160" r="5" fill="#336790"/>
+    <text x="247" y="165">PLpgSQL 3.00%</text>
+    <circle cx="235" cy="190" r="5" fill="#e34c26"/>
+    <text x="247" y="195">HTML 2.00%</text>
+  </g>
+</svg>
